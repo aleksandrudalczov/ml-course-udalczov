@@ -1,0 +1,47 @@
+{
+  "linear_regression": {
+    "rmse_log": 0.12398521866427661,
+    "mae_log": 0.08405450100526013,
+    "r2_log": 0.8912891739289275,
+    "rmse_real": 18893.52280417442,
+    "train_time_sec": 0.0073435306549072266
+  },
+  "ridge": {
+    "alpha": 1.0,
+    "rmse_log": 0.12401271986459217,
+    "mae_log": 0.08416008498707735,
+    "r2_log": 0.8912409422153863,
+    "rmse_real": 18923.155509962,
+    "train_time_sec": 0.002454519271850586
+  },
+  "lasso": {
+    "alpha": 0.0005,
+    "rmse_log": 0.12168977287857594,
+    "mae_log": 0.08258508051600442,
+    "r2_log": 0.8952772272934677,
+    "rmse_real": 18373.70260789277,
+    "train_time_sec": 0.1516132354736328,
+    "n_features_selected": 172,
+    "n_features_dropped": 50
+  },
+  "elasticnet": {
+    "alpha": 0.001,
+    "l1_ratio": 0.5,
+    "rmse_log": 0.12177610746694734,
+    "mae_log": 0.0825532201352162,
+    "r2_log": 0.8951285803781905,
+    "rmse_real": 18381.571985622402,
+    "train_time_sec": 0.11306357383728027
+  },
+  "xgboost": {
+    "n_estimators": 500,
+    "learning_rate": 0.05,
+    "max_depth": 4,
+    "rmse_log": 0.12100766448636029,
+    "mae_log": 0.0787625554952261,
+    "r2_log": 0.8964479432959855,
+    "rmse_real": 19475.179227205077,
+    "train_time_sec": 0.4315805435180664
+  },
+  "best_model": "XGBoost"
+}
